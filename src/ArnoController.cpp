@@ -13,6 +13,7 @@ int hex2int (char c) {
         return c - 'A' + 10;
     if (c >= 'a' && c <= 'f')
         return c - 'a' + 10;
+    return 0;
 }   //  hex2int
 
 void ArnoController::init() {
